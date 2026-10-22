@@ -41,7 +41,7 @@ class MigrationTests(unittest.TestCase):
     def test_postgresql_sql_can_be_generated_offline(self):
         output = io.StringIO()
         with patch.dict(os.environ, {'MIGRATION_DATABASE_URL': 'postgresql://unused:unused@localhost/unused'}):
-            command.upgrade(self.config(output), 'head', sql=True)
+            command.upgrade(self.config(output), '0001', sql=True)
         sql = output.getvalue()
         self.assertIn('CREATE UNIQUE INDEX uq_inventory_identity', sql)
         self.assertIn('BOOLEAN DEFAULT true', sql)

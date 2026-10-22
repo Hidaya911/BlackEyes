@@ -56,6 +56,42 @@ exposing the application publicly. Frontend role checks are only navigation guar
 
 ## Database migrations
 
+### Supabase public-table security
+
+The browser accesses application data through FastAPI, not the Supabase Data API.
+Public PostgreSQL tables therefore use RLS with a restrictive deny policy for
+Supabase `anon` and `authenticated` roles. Backend access relies on the configured
+database role owning the tables (without FORCE RLS), or having BYPASSRLS.
+Application session authorization remains the responsibility of FastAPI.
+Storage buckets and their policies are separate and are not changed.
+
+For an existing database, audit and then apply independently of Alembic adoption:
+
+```sh
+cd backend
+python scripts/secure_public_tables.py
+python scripts/secure_public_tables.py --apply
+```
+
+If the transaction pooler is unavailable, use `--apply --session-pooler` to
+connect through port 5432 for this operation only. Alternatively, after verifying
+the deployed role with the audit, run `scripts/secure_public_tables.sql` in the
+Supabase SQL Editor. Neither approach changes the runtime connection settings.
+
+Use the same database role as the deployed backend. The script refuses unsafe
+roles, sets short lock timeouts, changes all existing public tables atomically,
+and checks backend reads and Supabase API role isolation before commit. It does
+not insert, update, delete, or recreate application data. Repeating it is safe.
+Keep a current backup and verify deployed sign-in, products, orders, and payments
+after applying. This operates on the database selected by backend/.env; verify
+that deployment uses the same project and role. Do not publish the connection URL.
+
+Revision `0002` applies the same protection during online PostgreSQL migrations;
+SQLite is unchanged. Offline SQL generation is supported through `0001` only,
+because `0002` must inspect actual tables and role capabilities. Its downgrade
+deliberately retains security protection. Run the audit after creating additional
+tables outside migrations; new tables do not inherit RLS automatically.
+
 Application startup never creates or alters tables. New, empty databases:
 
 ```sh
