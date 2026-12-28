@@ -138,13 +138,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
                 Start a project →
               </Button>
 
-              <Button
-                variant="outline-secondary"
-                className="rounded-pill px-4 py-2 text-white bg-transparent"
-                style={{ borderColor: '#334155' }}
-              >
-                See our work
-              </Button>
+              
             </div>
 
             <Row

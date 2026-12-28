@@ -1,6 +1,6 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import { FaFacebookF, FaInstagram, FaTwitter } from 'react-icons/fa';
+import { FaFacebookF, FaInstagram, FaTwitter, FaWhatsapp } from 'react-icons/fa';
 import logo from '../../assets/logo in white.png';
  
 
@@ -44,7 +44,7 @@ export const Footer: React.FC = () => {
               <a href="https://www.facebook.com/share/1JgazRA6D9/" className="btn btn-outline-secondary rounded-circle text-white d-flex align-items-center justify-content-center" style={{ width: '35px', height: '35px' }}><FaFacebookF size={14} /></a>
               <a href=" https://www.instagram.com/blackeyes.print?stkn=ZHl0bjhlNXo1eG1h" className="btn btn-outline-secondary rounded-circle text-white d-flex align-items-center justify-content-center" style={{ width: '35px', height: '35px' }}><FaInstagram size={14} /></a>
               
-              <a href="#" className="btn btn-outline-secondary rounded-circle text-white d-flex align-items-center justify-content-center" style={{ width: '35px', height: '35px' }}><FaTwitter size={14} /></a>
+              <a href="https://wa.me/96176039596" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="btn btn-outline-secondary rounded-circle text-white d-flex align-items-center justify-content-center" style={{ width: '35px', height: '35px' }}><FaWhatsapp size={14} /></a>
             </div>
           </Col>
         </Row>
