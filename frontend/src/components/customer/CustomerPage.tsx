@@ -17,6 +17,8 @@ import { WholesaleRegistration } from '../home/WholesaleRegistration';
 import { AboutSection } from '../home/AboutSection';
 import { Footer } from '../home/Footer';
 import '../../style/Storefront.css';
+import '../../style/HomeTransitions.css';
+import { useSectionTransitions } from '../../hooks/useSectionTransitions';
 type CustomerSection = 'Explore' | 'Products' | 'My orders' | 'Profile settings';
 import { CustomerOrders } from "./CustomerOrders";
 import { CustomerCheckout } from './CustomerCheckout';
@@ -154,6 +156,8 @@ export function CustomerPage({ user, onLogin, onSignup, onLogout, onProfileSaved
   async function refreshCatalog() {
     setProducts(await getCustomerProducts());
   }
+
+  useSectionTransitions(section === 'Explore');
 
   function goHome(anchor = 'home') {
     if (anchor === 'services') { openProducts(); return; }

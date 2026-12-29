@@ -12,6 +12,7 @@ export const AboutSection: React.FC = () => {
           <Col lg={7}>
             <div
               className="rounded-4 p-4 p-lg-5 text-white position-relative overflow-hidden shadow h-100 d-flex flex-column justify-content-between"
+              data-reveal="print"
               style={{
                 backgroundColor: '#070a13',
                 backgroundImage:
@@ -23,6 +24,7 @@ export const AboutSection: React.FC = () => {
             >
               <div
                 className="position-absolute"
+                data-reveal="plate-c"
                 style={{
                   right: '34px',
                   bottom: '26px',
@@ -37,6 +39,7 @@ export const AboutSection: React.FC = () => {
               />
               <div
                 className="position-absolute"
+                data-reveal="plate-m"
                 style={{
                   right: '10px',
                   bottom: '54px',
@@ -51,6 +54,7 @@ export const AboutSection: React.FC = () => {
               />
               <div
                 className="position-absolute rounded-circle"
+                data-reveal="plate-y"
                 style={{
                   right: '26px',
                   bottom: '14px',
@@ -82,9 +86,9 @@ export const AboutSection: React.FC = () => {
 
           {/* Right Stats Grid Box with White Background & Icons */}
           <Col lg={5}>
-            <div className="bg-white rounded-4 p-4 shadow-sm border h-100 d-flex flex-column justify-content-center">
+            <div className="bg-white rounded-4 p-4 shadow-sm border h-100 d-flex flex-column justify-content-center" data-reveal="rise">
               <Row className="g-4">
-                <Col xs={6} className="text-center">
+                <Col xs={6} className="text-center" data-reveal="pop">
                   <div
                     className="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-2"
                     style={{ width: 44, height: 44, background: 'rgba(0,174,239,0.12)' }}
@@ -94,7 +98,7 @@ export const AboutSection: React.FC = () => {
                   <h3 className="fw-bold text-dark mb-1 fs-3">10+</h3>
                   <span className="text-muted" style={{ fontSize: '0.7rem', letterSpacing: '0.5px' }}>Years of Experience</span>
                 </Col>
-                <Col xs={6} className="text-center">
+                <Col xs={6} className="text-center" data-reveal="pop">
                   <div
                     className="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-2"
                     style={{ width: 44, height: 44, background: 'rgba(255,0,127,0.10)' }}
@@ -104,7 +108,7 @@ export const AboutSection: React.FC = () => {
                   <h3 className="fw-bold text-dark mb-1 fs-3">500+</h3>
                   <span className="text-muted" style={{ fontSize: '0.7rem', letterSpacing: '0.5px' }}>Happy Customers</span>
                 </Col>
-                <Col xs={6} className="text-center">
+                <Col xs={6} className="text-center" data-reveal="pop">
                   <div
                     className="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-2"
                     style={{ width: 44, height: 44, background: 'rgba(255,193,7,0.15)' }}
@@ -114,7 +118,7 @@ export const AboutSection: React.FC = () => {
                   <h3 className="fw-bold text-dark mb-1 fs-3">5K+</h3>
                   <span className="text-muted" style={{ fontSize: '0.7rem', letterSpacing: '0.5px' }}>Projects Completed</span>
                 </Col>
-                <Col xs={6} className="text-center">
+                <Col xs={6} className="text-center" data-reveal="pop">
                   <div
                     className="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-2"
                     style={{ width: 44, height: 44, background: 'rgba(255,193,7,0.15)' }}

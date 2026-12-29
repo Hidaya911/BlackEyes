@@ -66,7 +66,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
           style={{ maxWidth: '1600px', margin: '0 auto' }}
         >
           <Col lg={6} className="text-start ps-lg-5">
-            <div className="d-flex align-items-center gap-2 mb-4">
+            <div className="d-flex align-items-center gap-2 mb-4" data-reveal="rise">
               <span
                 style={{
                   width: '8px',
@@ -108,6 +108,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
 
             <h1
               className="display-4 fw-bold mb-4 lh-tight"
+              data-reveal="rise"
               style={{ fontFamily: 'sans-serif' }}
             >
               Your ideas, printed to{' '}
@@ -116,6 +117,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
 
             <p
               className="text-secondary mb-4 fs-6"
+              data-reveal="rise"
               style={{
                 maxWidth: '500px',
                 lineHeight: '1.6',
@@ -127,7 +129,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
               so what you see is exactly what you get.
             </p>
 
-            <div className="d-flex flex-wrap gap-3 mb-5">
+            <div className="d-flex flex-wrap gap-3 mb-5" data-reveal="rise">
               <Button
                 className="rounded-pill px-4 py-2 border-0 fw-semibold text-white"
                 style={{
@@ -143,6 +145,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
 
             <Row
               className="pt-4 border-top text-secondary g-4"
+              data-reveal="rise"
               style={{
                 borderColor: '#1e293b !important',
                 fontSize: '0.85rem',
@@ -207,6 +210,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
               {/* Image with thin glowing blue border */}
               <div
                 className="rounded-4 overflow-hidden shadow-lg w-100"
+                data-reveal="print"
                 style={{
                   backgroundColor: '#0d1322',
                   border: '1px solid rgba(0, 210, 255, 0.8)',
@@ -233,6 +237,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
                 }}
               >
                 <span
+                  data-reveal="bar"
                   style={{
                     width: '4px',
                     height: '24px',
@@ -242,6 +247,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
                 ></span>
 
                 <span
+                  data-reveal="bar"
                   style={{
                     width: '4px',
                     height: '24px',
@@ -251,6 +257,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
                 ></span>
 
                 <span
+                  data-reveal="bar"
                   style={{
                     width: '4px',
                     height: '24px',
@@ -260,6 +267,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject }) => {
                 ></span>
 
                 <span
+                  data-reveal="bar"
                   style={{
                     width: '4px',
                     height: '24px',

@@ -14,7 +14,7 @@ export const FeaturesBar: React.FC = () => {
       <Container fluid className="px-0">
         <Row className="g-0 border-top border-bottom" style={{ borderColor: '#e6dfd3 !important' }}>
           {features.map((feat, idx) => (
-            <Col lg={3} sm={6} xs={12} key={idx} className="border-end border-bottom border-lg-bottom-0" style={{ borderColor: '#e6dfd3 !important' }}>
+            <Col lg={3} sm={6} xs={12} key={idx} data-reveal="ink" className="border-end border-bottom border-lg-bottom-0" style={{ borderColor: '#e6dfd3 !important' }}>
               <div className="p-4 p-lg-5">
                 <div className="fw-bold mb-2" style={{ fontSize: '0.75rem', letterSpacing: '1px', color: '#ff007f' }}>
                   {feat.num} / {feat.category}
